@@ -17,7 +17,7 @@
 ### High-Level Design Principles
 * **Zero Open Ports (Zero Trust Network Access):** No inbound ports are exposed on the local firewall. All external ingress is brokered exclusively through an outbound-only **Cloudflare Tunnel**.
 * **Identity-Aware Access:** Network perimeter trust is eliminated. Every application (production web apps, internal dashboards, staging environments) is gated behind a centralized **Identity Provider (IdP)** enforcing Single Sign-On (SSO) and Multi-Factor Authentication (MFA).
-* **Declarative Infrastructure (IaC):** All compute resources (VMs/LXC containers), virtual networking, and cloud ingress rules are provisioned and version-controlled using **Terraform**.
+* **Declarative Infrastructure (IaC):** All compute resources (VMs/LXC containers), virtual networking, and cloud ingress rules are provisioned and version-controlled using **Terraform** and Git.
 * **Environment Isolation:** Clear logical separation between production workloads (`App - Prod`), development/staging (`App - Dev`), core infrastructure (`Private DNS`, `IdP`), and media/storage services.
 
 ---
@@ -28,12 +28,12 @@
 | :--- | :--- | :--- |
 | **Infrastructure as Code (IaC)** | Terraform (`proxmox` & `cloudflare` providers) | Automated lifecycle management, state management, reusable modules, elimination of configuration drift. |
 | **Zero Trust & Cloud Networking** | Cloudflare Zero Trust, Tunnels (`cloudflared`), Reverse Proxy, Pi-Hole | Outbound-only ingress, TLS termination, split-horizon DNS, ad/tracker sinkholing, DDoS mitigation. |
-| **Identity & Access Management (IAM)** | Centralized IdP (e.g., Authentik / Keycloak), OIDC, SAML 2.0, RBAC | Identity-as-Code, centralized SSO, MFA enforcement, least-privilege access policies, session management. |
+| **Identity & Access Management (IAM)** | Centralized IdP (e.g., Authentik), OIDC, SAML 2.0, RBAC | Identity-as-Code, centralized SSO, MFA enforcement, least-privilege access policies, session management. |
 | **On-Premise Virtualization** | Proxmox VE (Type-1 Hypervisor), LXC Containers, VMs | Bare-metal resource allocation, storage pool management (External SSD), high-availability concepts (built-in UPS). |
 | **Systems Administration** | Linux (Debian/Ubuntu), Turnkey File Server, Plex Media Server | Service hardening, storage mounting/permissions, log monitoring, backup & disaster recovery planning. |
 
 ---
-
+<!-- 
 ## 📂 Repository Structure
 
 ```text
@@ -56,7 +56,7 @@
 │   ├── reverse-proxy/              # Internal routing rules
 │   └── pihole/                     # Custom DNS records & blocklists
 └── README.md
-```
+``` -->
 
 ---
 
@@ -119,10 +119,10 @@ To further mirror enterprise production standards, the following enhancements ar
 ---
 
 ## 📬 Contact & Career Profile
-Built and maintained by **[Your Name]** — *Systems Engineer transitioning into Cloud & IAM Architecture.*
+Built and maintained by **Hao Zheng** — *Systems Engineer transitioning into Cloud & IAM Architecture.*
 
 With nearly 10 years of foundational IT experience in systems administration and enterprise support, I leverage practical operational knowledge alongside modern IaC, Zero Trust, and IAM principles to build secure, automated, and resilient infrastructure.
 
-* **LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-* **GitHub:** [github.com/yourusername](https://github.com/yourusername)
-* **Email:** your.email@example.com
+* **LinkedIn:** [Hao Zheng](https://www.linkedin.com/in/hao-zheng-151233aa/)
+* **GitHub:** [github.com/Haosolo](https://github.com/Haosolo/homelab-architecture-demo)
+* **Email:** rubysake@gmail.com
