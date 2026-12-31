@@ -12,7 +12,7 @@
 
 ## 🏗️ System Architecture
 
-![Architecture Diagram](./docs/architecture-diagram.png)
+![Architecture Diagram](.diagram.webp)
 *(Note: Replace `./docs/architecture-diagram.png` with the path to your uploaded diagram image)*
 
 ### High-Level Design Principles
