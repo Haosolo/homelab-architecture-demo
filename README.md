@@ -12,8 +12,7 @@
 
 ## 🏗️ System Architecture
 
-![Architecture Diagram](.diagram.webp)
-*(Note: Replace `./docs/architecture-diagram.png` with the path to your uploaded diagram image)*
+![alt text](diagram.webp)
 
 ### High-Level Design Principles
 * **Zero Open Ports (Zero Trust Network Access):** No inbound ports are exposed on the local firewall. All external ingress is brokered exclusively through an outbound-only **Cloudflare Tunnel**.
